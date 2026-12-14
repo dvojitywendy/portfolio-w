@@ -20,7 +20,7 @@
       images: [
         { f: 'assets/promptticky-tshirt/01-final.jpg', cap: { en: 'Final version — IBM Plex Sans with a cursor', cz: 'Finální verze — IBM Plex Sans s kurzorem' } },
         { f: 'assets/promptticky-tshirt/02-motif.jpg', cap: { en: 'The motif, print-ready for DTF', cz: 'Motiv připravený pro DTF tisk' } },
-        { f: 'assets/promptticky-tshirt/03-please-guy-reference.jpg', cap: { en: 'The starting point — Please Guy, the meme behind the parody', cz: 'Výchozí bod — Please Guy, meme, které parodizuji' } },
+        { f: 'assets/promptticky-tshirt/03-please-guy-reference.jpg', cap: { en: 'The starting point — Please Guy, the meme behind the parody', cz: 'Výchozí bod — Please Guy, meme, které paroduji' } },
         { f: 'assets/promptticky-tshirt/04-robot-versions.jpg', cap: { en: 'First robot (left) looked like it doubted itself; the second one (right) is truly begging', cz: 'První robot (vlevo) spíš pochyboval sám o sobě; druhý (vpravo) opravdu škemrá' } },
         { f: 'assets/promptticky-tshirt/05-vector-outline.jpg', cap: { en: 'Vectorised in Illustrator — outline view (left) and the cleaned-up result (right)', cz: 'Vektorizace v Illustratoru — obrysové zobrazení (vlevo) a vyčištěný výsledek (vpravo)' } },
         { f: 'assets/promptticky-tshirt/06-din-version.jpg', cap: { en: 'The rival — DIN capitals, the classic meme format', cz: 'Rivalka — DIN ve verzálkách, klasický meme formát' } },
