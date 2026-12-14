@@ -22,12 +22,13 @@
         { f: 'assets/promptticky-tshirt/02-motif.jpg', cap: { en: 'The motif, print-ready for DTF', cz: 'Motiv připravený pro DTF tisk' } },
         { f: 'assets/promptticky-tshirt/03-please-guy-reference.jpg', cap: { en: 'The starting point — Please Guy, the meme behind the parody', cz: 'Výchozí bod — Please Guy, meme, které parodizuji' } },
         { f: 'assets/promptticky-tshirt/04-robot-versions.jpg', cap: { en: 'First robot (left) looked like it doubted itself; the second one (right) is truly begging', cz: 'První robot (vlevo) spíš pochyboval sám o sobě; druhý (vpravo) opravdu škemrá' } },
-        { f: 'assets/promptticky-tshirt/05-din-version.jpg', cap: { en: 'The rival — DIN capitals, the classic meme format', cz: 'Rivalka — DIN ve verzálkách, klasický meme formát' } },
-        { f: 'assets/promptticky-tshirt/06-accent-colours.jpg', cap: { en: 'Looking for the accent: green blends into the army olive', cz: 'Hledání akcentu: zelená splývá s army olivovou' } },
-        { f: 'assets/promptticky-tshirt/07-text-colours.jpg', cap: { en: 'Coloured type — Adobe Color palettes on army green', cz: 'Barevný text — palety z Adobe Color na army zelené' } },
-        { f: 'assets/promptticky-tshirt/08-monospace.jpg', cap: { en: 'Monospace attempts — the thin weights faded next to the robot', cz: 'Pokusy s monospace — tenké řezy vedle robota zeslábly' } },
-        { f: 'assets/promptticky-tshirt/09-spacing.jpg', cap: { en: 'Optical spacing, before and after: the light antenna made the top gap look bigger', cz: 'Optické mezery, před a po: lehká anténa dělala horní mezeru opticky větší' } },
-        { f: 'assets/promptticky-tshirt/10-first-draft.jpg', cap: { en: 'First preview — the print came out small because of a 72 DPI export', cz: 'První náhled — potisk vyšel malý kvůli exportu v 72 DPI' } }
+        { f: 'assets/promptticky-tshirt/05-vector-outline.jpg', cap: { en: 'Vectorised in Illustrator — outline view (left) and the cleaned-up result (right)', cz: 'Vektorizace v Illustratoru — obrysové zobrazení (vlevo) a vyčištěný výsledek (vpravo)' } },
+        { f: 'assets/promptticky-tshirt/06-din-version.jpg', cap: { en: 'The rival — DIN capitals, the classic meme format', cz: 'Rivalka — DIN ve verzálkách, klasický meme formát' } },
+        { f: 'assets/promptticky-tshirt/07-accent-colours.jpg', cap: { en: 'Looking for the accent: green blends into the army olive', cz: 'Hledání akcentu: zelená splývá s army olivovou' } },
+        { f: 'assets/promptticky-tshirt/08-text-colours.jpg', cap: { en: 'Coloured type — Adobe Color palettes on army green', cz: 'Barevný text — palety z Adobe Color na army zelené' } },
+        { f: 'assets/promptticky-tshirt/09-monospace.jpg', cap: { en: 'Monospace attempts — the thin weights faded next to the robot', cz: 'Pokusy s monospace — tenké řezy vedle robota zeslábly' } },
+        { f: 'assets/promptticky-tshirt/10-spacing.jpg', cap: { en: 'Optical spacing, before and after: the light antenna made the top gap look bigger', cz: 'Optické mezery, před a po: lehká anténa dělala horní mezeru opticky větší' } },
+        { f: 'assets/promptticky-tshirt/11-first-draft.jpg', cap: { en: 'First preview — the print came out small because of a 72 DPI export', cz: 'První náhled — potisk vyšel malý kvůli exportu v 72 DPI' } }
       ],
       cover: 'assets/promptticky-tshirt/01-final.jpg',
       video: null
